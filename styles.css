@@ -674,42 +674,170 @@ RESPONSIVE ADJUSTMENTS
 ========================== */
 
 @media (max-width: 768px) {
+    .container {
+        width: 100%;
+        padding: 16px 12px 24px;
+    }
+
+    .welcome-card {
+        width: min(90%, 430px);
+        max-height: calc(100svh - 32px);
+        padding: 32px 20px;
+    }
+
+    .welcome-card h1 {
+        font-size: clamp(2rem, 10vw, 2.6rem);
+    }
+
+    .welcome-card h2 {
+        font-size: 1.75rem;
+    }
+
     .hamster-border {
-        width: 55px;
-        height: 55px;
-    }
-
-    .hamster-left {
-        left: 0;
-    }
-
-    .hamster-right {
-        right: 0;
+        display: none;
     }
 
     .hero {
-        padding: 35px 20px;
+        padding: 32px 16px;
+        border-radius: 26px;
+        margin-bottom: 24px;
     }
 
     .hero h1 {
-        font-size: 2.3rem;
+        font-size: clamp(1.8rem, 9vw, 2.3rem);
+    }
+
+    .hero p {
+        font-size: 1rem;
     }
 
     .hero-avatar {
-        width: 120px;
-        height: 120px;
+        width: min(120px, 35vw);
+        height: min(120px, 35vw);
     }
 
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .gallery-item {
+        padding: 8px;
+    }
+
+    .gallery-item img,
+    .gallery-item video {
+        height: clamp(150px, 46vw, 250px);
+    }
+
+    .section-box {
+        padding: 22px 14px;
+        border-radius: 24px;
+        margin-bottom: 24px;
+    }
+
+    .section-title {
+        font-size: 1.65rem;
+    }
+
+    .wish-card {
+        padding: 20px 18px;
+    }
+
+    .wish-card p {
+        font-size: 1rem;
+    }
+
+    footer {
+        padding: 32px 12px;
+    }
+
+    footer h3 {
+        font-size: 1.55rem;
+    }
+
+    #lightbox-image,
+    #lightbox-video {
+        max-width: 92vw !important;
+        max-height: 68svh !important;
+    }
+
+    .lightbox-content-wrapper {
+        width: 100%;
+        padding: 58px 50px 24px;
+        gap: 12px;
+    }
+
+    .lightbox-buttons {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+        width: auto;
+    }
+
+    .lightbox-buttons button,
+    .lightbox-buttons a {
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+
+    #close-lightbox {
+        top: 12px;
+        right: 18px;
+        font-size: 38px;
+    }
+
+    #prev-photo,
+    #next-photo {
+        top: auto;
+        bottom: 18px;
+        transform: none;
+        width: 48px;
+        height: 48px;
+        font-size: 22px;
+    }
+
+    #prev-photo {
+        left: 18px;
+    }
+
+    #next-photo {
+        right: 18px;
+    }
+
+    #prev-photo:hover,
+    #next-photo:hover {
+        transform: scale(1.05);
+    }
+
+    #music-btn {
+        width: 54px;
+        height: 54px;
+        font-size: 21px;
+        left: 12px;
+        bottom: 12px;
+    }
+}
+
+@media (max-width: 480px) {
     .gallery-grid {
         grid-template-columns: 1fr;
     }
 
-    .gallery-item img {
-        height: 250px;
+    .gallery-item img,
+    .gallery-item video {
+        height: min(72vw, 330px);
     }
 
-    .section-box {
-        padding: 25px;
+    .gallery-item:nth-child(even),
+    .gallery-item:nth-child(odd) {
+        transform: none;
+    }
+
+    .hero::after {
+        right: 12px;
+        top: 12px;
+        font-size: 28px;
     }
 
     .lightbox-buttons {
@@ -717,49 +845,16 @@ RESPONSIVE ADJUSTMENTS
         width: 100%;
         align-items: center;
     }
+}
 
-    #prev-photo,
-    #next-photo {
-        width: 48px;
-        height: 48px;
-        font-size: 22px;
+@media (min-width: 769px) and (max-width: 1100px) {
+    .container {
+        width: calc(100% - 140px);
     }
 
-    #prev-photo {
-        left: 15px;
-    }
-
-    #next-photo {
-        right: 15px;
-    }
-
-    .mascot-right {
-        width: 110px;
-    }
-
-    .mascot-right.show {
-        transform: translateX(-130px);
-    }
-
-    .mascot-left {
-        width: 110px;
-    }
-
-    .mascot-left.show {
-        transform: translateX(130px);
-    }
-
-    #music-btn {
-        width: 58px;
-        height: 58px;
-        font-size: 22px;
-        left: 15px;
-        bottom: 15px;
-    }
-
-    .welcome-card {
-        width: 90%;
-        padding: 35px 20px;
+    .hamster-border {
+        width: 85px;
+        height: 85px;
     }
 }
 
